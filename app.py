@@ -4,7 +4,8 @@ import os
 import streamlit as st
 
 
-
+PASTA_DO_PROJETO = os.path.dirname(os.path.abspath(__file__))
+CAMINHO_IMAGEM = os.path.join(PASTA_DO_PROJETO, "imagens", "tecnologia.png")
 st.set_page_config(page_title="Meu Portfólio", page_icon="💻", layout="centered")
 
 
