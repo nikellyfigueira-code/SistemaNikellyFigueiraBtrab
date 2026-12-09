@@ -7,9 +7,6 @@ import streamlit as st
 
 st.set_page_config(page_title="Meu Portfólio", page_icon="💻", layout="centered")
 
-# Caminho da imagem (pasta "imagens" ao lado do app.py)
-PASTA_DO_PROJETO = os.path.dirname(os.path.abspath(__file__))
-CAMINHO_IMAGEM = os.path.join(PASTA_DO_PROJETO, "imagens", "tecnologia.png")
 
 
 st.title("💻 Portfólio de um Estudante de Informática")
